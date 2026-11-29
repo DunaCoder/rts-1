@@ -25,6 +25,8 @@ shape = SubResource("CapsuleShape3D_3qttg")
 mesh = SubResource("CapsuleMesh_frbq0")
 
 [node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1219238708]
+avoidance_enabled = true
+use_3d_avoidance = true
 
 [node name="SelectionRing" type="MeshInstance3D" parent="." unique_id=593489714]
 mesh = SubResource("TorusMesh_dfx5d")

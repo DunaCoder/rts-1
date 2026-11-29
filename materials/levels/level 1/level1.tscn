@@ -32,7 +32,7 @@ transform = Transform3D(1, 0, 0, 0, 0.9500483, 0.3121028, 0, -0.3121028, 0.95004
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=954585824]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=2033999208]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08999634, 0.82270527, 0.28308105)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08999634, 0.49663353, 0.28308105)
 shape = SubResource("BoxShape3D_ii2lp")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=209036544]
@@ -43,7 +43,7 @@ mesh = SubResource("PlaneMesh_exerc")
 navigation_mesh = SubResource("NavigationMesh_2fvln")
 
 [node name="Unit0" parent="." unique_id=1377176289 instance=ExtResource("2_ii2lp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1758661, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3257327, 0)
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=714449120]
 transform = Transform3D(1, 0, 0, 0, 0.7071068, 0.7071068, 0, -0.7071068, 0.7071068, 0, 15, 17.441023)
