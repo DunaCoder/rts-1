@@ -5,7 +5,7 @@ extends CharacterBody3D
 @export var arrival_distance: float = 0.25
 
 @onready var navigation_agent: NavigationAgent3D = $NavigationAgent3D
-@onready var selection_ring: MeshInstance3D = $SelectionRing
+@onready var selection_ring: Node3D = $SelectionCircle
 @onready var path_line: MeshInstance3D = $PathLine
 
 var is_selected: bool = false

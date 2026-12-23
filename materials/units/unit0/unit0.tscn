@@ -1,14 +1,11 @@
 [gd_scene format=3 uid="uid://bttefagbr8dns"]
 
 [ext_resource type="Script" uid="uid://cwodnlt14gtry" path="res://materials/units/unit0/unit_0.gd" id="1_dfx5d"]
+[ext_resource type="PackedScene" uid="uid://d10pojk1demil" path="res://materials/3D/selection_circle/selection_circle.tscn" id="2_3qttg"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_3qttg"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_frbq0"]
-
-[sub_resource type="TorusMesh" id="TorusMesh_dfx5d"]
-inner_radius = 0.7
-outer_radius = 0.9
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dfx5d"]
 albedo_color = Color(1, 0, 0, 1)
@@ -28,8 +25,7 @@ mesh = SubResource("CapsuleMesh_frbq0")
 avoidance_enabled = true
 use_3d_avoidance = true
 
-[node name="SelectionRing" type="MeshInstance3D" parent="." unique_id=593489714]
-mesh = SubResource("TorusMesh_dfx5d")
+[node name="SelectionCircle" parent="." unique_id=10665031 instance=ExtResource("2_3qttg")]
 
 [node name="PathLine" type="MeshInstance3D" parent="." unique_id=647730492]
 material_overlay = SubResource("StandardMaterial3D_dfx5d")

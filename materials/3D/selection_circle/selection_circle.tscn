@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://d10pojk1demil"]
+
+[ext_resource type="Script" uid="uid://cxqrvhomtnwbi" path="res://resources/3D/selection_circle/selection_circle.gd" id="1_ev6lv"]
+
+[sub_resource type="TorusMesh" id="TorusMesh_ev6lv"]
+inner_radius = 0.96
+ring_segments = 12
+
+[node name="SelectionCircle" type="Node3D" unique_id=10665031]
+script = ExtResource("1_ev6lv")
+
+[node name="RingMesh" type="MeshInstance3D" parent="." unique_id=1650954548]
+mesh = SubResource("TorusMesh_ev6lv")
